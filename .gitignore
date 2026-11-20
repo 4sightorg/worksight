@@ -97,3 +97,4 @@ apps/web/.next/analyze/
 # Secrets
 ######################
 .secrets
+.vercel
